@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Senke, Stille zum Mitnehmen</title>
+<meta name="claude:search" content="Fiktive Produktwebsite auf Deutsch für Senke, ein Porzellangefäß, das Stille aufnimmt und woanders wieder abgibt. Die lange Scrollseite beginnt seriös mit Hörprobe, Technik und Preisen und wird nach unten immer verrückter: Flur, Treppe, Augen, Zähne, falsche Dialogfenster. Satire, surreale Landingpage, komischer Horror.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Senke ist ein Gefäß aus Porzellan. Es nimmt Stille auf, wo es welche gibt, und gibt sie ab, wo du sie brauchst.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Senke, Stille zum Mitnehmen">
+<meta property="og:description" content="Senke ist ein Gefäß aus Porzellan. Es nimmt Stille auf, wo es welche gibt, und gibt sie ab, wo du sie brauchst.">
+<meta property="og:url" content="https://jahoefne.github.io/senke/">
+<meta property="og:image" content="https://jahoefne.github.io/senke/assets/vorschau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,slnt,wdth,wght,GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC@8..144,-10..0,25..151,100..1000,-200..150,27..175,323..603,25..135,649..854,-305..-98,560..788,416..570,528..760&family=UnifrakturMaguntia&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-stage="0">
+
+<!-- wiederverwendete Zeichnungen -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-gefaess" viewBox="0 0 100 70"><path d="M20 8C6 18 0 32 4 44c4 13 17 22 28 24h36c11-2 24-11 28-24 4-12-2-26-16-36-2-2-5-1-6 1C69 22 60 30 58 44H42C40 30 31 22 26 9c-1-2-4-3-6-1z"/></symbol>
+  <symbol id="s-kopf" viewBox="0 0 60 80"><path d="M30 2C14 2 5 13 5 27c0 11 5 17 9 22v14c0 3 2 5 5 5h7v10h26V62c5-1 8-5 8-10v-7l5-3-6-13C58 12 48 2 30 2z"/></symbol>
+  <symbol id="s-stern" viewBox="0 0 20 20"><path d="M10 1l2.7 5.8 6.3.8-4.600 4.400 1.200 6.300L10 15.200 4.400 18.300l1.200-6.300L1 7.600l6.300-.8z"/></symbol>
+</svg>
+
+<header id="nav">
+  <a class="marke" href="#start" aria-label="Senke, zum Anfang"><svg aria-hidden="true"><use href="#s-gefaess"/></svg><b>Senke</b></a>
+  <nav aria-label="Hauptnavigation"><a href="#funktion">Funktion</a><a href="#technik">Technik</a><a href="#sorten">Sorten</a><a href="#preise">Preise</a><a href="#fragen">Fragen</a></nav>
+  <button id="ton" type="button" aria-pressed="false">Ton an</button>
+  <a class="knopf" id="cta" href="#preise">Vorbestellen</a>
+</header>
+<div id="fuellstand" aria-hidden="true"><i></i><span>Füllstand <b>0 %</b></span></div>
+
+<main>
+<!-- 0 · seriös -->
+<section id="start" class="hero" data-s="0">
+  <picture class="bild"><source media="(max-width:760px)" srcset="assets/hero1_m.webp"><img src="assets/hero1.webp" alt="Senke, ein rundes weißes Porzellangefäß mit korallenrot glasiertem Trichter, daneben die weiße Verschlusskugel" width="2000" height="1125" fetchpriority="high"></picture>
+  <picture class="bild zwei"><source media="(max-width:760px)" srcset="assets/hero2_m.webp"><img src="assets/hero2.webp" alt="" width="2000" height="1125" loading="lazy"></picture>
+  <div class="text">
+    <h1 id="h1">Stille zum Mitnehmen</h1>
+    <p id="unterzeile">Senke ist ein Gefäß aus Porzellan. Es nimmt Stille auf, wo es welche gibt, und gibt sie ab, wo du sie brauchst: im Zug, im Großraumbüro, neben der Baustelle.</p>
+    <p class="reihe"><a class="knopf gross" href="#preise">Vorbestellen, 249 €</a><a class="knopf hell gross" href="#hoerprobe">Zur Hörprobe</a></p>
+  </div>
+</section>
+
+<section class="fakten w0" data-s="0" aria-label="Eckdaten">
+  <dl>
+    <div><dt>Stille pro Füllung</dt><dd>9 Stunden</dd></div>
+    <div><dt>leiser im Umkreis von 2,4 m</dt><dd>38 dB</dd></div>
+    <div><dt>leicht, passt in jeden Rucksack</dt><dd>410 g</dd></div>
+    <div><dt>Apps, Konten und Akkus</dt><dd>0</dd></div>
+  </dl>
+</section>
+
+<section id="funktion" class="schritte w0" data-s="0">
+  <div class="kopf"><h2>Nachts füllen, tagsüber öffnen</h2><p>Stille gibt es genug. Sie ist nur selten dort, wo man gerade sitzt. Senke hält sie fest, bis du sie brauchst.</p></div>
+  <article class="breit">
+    <img src="assets/schnee.webp" alt="Eine dunkle Senke steht offen im frischen Schnee vor Tannen" loading="lazy" width="1500" height="1100">
+    <div><h3>Aufnehmen</h3><p>Stell Senke offen an einen ruhigen Ort. Frischer Schnee ist ideal, aber auch die eigene Küche um vier Uhr früh ergibt eine volle Füllung. Das dauert etwa sechs Stunden.</p></div>
+  </article>
+  <article>
+    <div class="feld-blau"><img src="assets/v_kreide.webp" alt="Weiße Senke, mit der Kugel verschlossen" loading="lazy" width="900" height="800"></div>
+    <div><h3>Verschließen</h3><p>Leg die Kugel auf. Sie dichtet durch ihr eigenes Gewicht. Verschlossen hält sich eine Füllung bis zu vierzehn Monate, auch im Auto und im Keller.</p></div>
+  </article>
+  <article>
+    <img src="assets/zug.webp" alt="Eine terrakottafarbene Senke auf dem Tisch am Zugfenster, daneben ein Kaffeebecher" loading="lazy" width="1500" height="1100">
+    <div><h3>Öffnen</h3><p>Nimm die Kugel ab. Nach etwa drei Sekunden wird es im Umkreis von 2,4 Metern leise. Gespräche werden zu Lippenbewegungen, Bohrhämmer zu Gymnastik.</p></div>
+  </article>
+</section>
+
+<section id="hoerprobe" class="w0" data-s="0">
+  <div class="buehne" id="buehne">
+    <img class="offen" src="assets/v_offen.webp" alt="" width="900" height="800"><img class="zu" src="assets/v_kreide.webp" alt="" width="900" height="800"><img class="ball" src="assets/v_ball.webp" alt="" width="900" height="800">
+  </div>
+  <div class="pult">
+    <h2>Hör dir an, was fehlt</h2>
+    <div class="wahl" role="group" aria-label="Umgebung"><button type="button" data-ort="bahnhof" aria-pressed="true">Bahnhof</button><button type="button" data-ort="buero" aria-pressed="false">Großraumbüro</button><button type="button" data-ort="baustelle" aria-pressed="false">Baustelle</button></div>
+    <p class="pegel" aria-live="polite"><output id="db">82</output> dB</p>
+    <canvas id="welle" height="120" aria-hidden="true"></canvas>
+    <p class="reihe"><button class="knopf gross" id="kugel" type="button">Kugel abnehmen</button><button class="knopf hell gross" id="tonprobe" type="button">Mit Ton anhören</button></p>
+  </div>
+</section>
+
+<section id="technik" class="w0" data-s="0">
+  <div class="schnitt">
+    <img src="assets/cut.webp" alt="Querschnitt durch Senke: Kugel, glasierter Trichter und viele runde Kammern in der Porzellanwand" loading="lazy" width="1500" height="1150">
+    <span style="--x:64%;--y:20%"><b>Kugel</b>Verschluss, 96 g</span>
+    <span class="l" style="--x:36%;--y:50%"><b>Trichter</b>Eisenoxidglasur</span>
+    <span style="--x:78%;--y:66%"><b>Kammern</b>214 Stück</span>
+    <span class="l" style="--x:46%;--y:80%"><b>Kehle</b>führt nach unten</span>
+  </div>
+  <div class="text">
+    <h2>214 Kammern, in denen nichts passiert</h2>
+    <p>Schall ist Bewegung, und Bewegung braucht etwas, woran sie sich abstoßen kann. Die Wand von Senke besteht aus phasenporösem Porzellan, gebrannt bei 1.280 Grad. Jede Kammer ist so geformt, dass eine Schwingung hineinfindet, aber nicht wieder heraus.</p>
+    <p>Ist Senke mit Stille gefüllt, läuft der Vorgang rückwärts: Die Kammern geben Ruhe ab und nehmen dafür Lärm auf. Strom ist dafür nicht nötig.</p>
+  </div>
+  <figure class="vergleich">
+    <figcaption>Lautstärke am Ohr in Dezibel, geschlossen und geöffnet</figcaption>
+    <div id="balken"></div>
+  </figure>
+</section>
+
+<section class="nacht w0" data-s="0">
+  <img src="assets/nacht.webp" alt="Senke auf einem Nachttisch neben einer Kugellampe" loading="lazy" width="1500" height="1100">
+  <div><h2>Auch neben dem Bett zu Hause</h2><p>Straße, Nachbarn, die Heizung im Haus gegenüber: Mit offener Senke schläfst du wie auf dem Land. Den Wecker hörst du trotzdem. Dafür haben wir gesorgt.</p></div>
+</section>
+
+<section id="farben" class="w0" data-s="0">
+  <h2>Drei Farben, von Hand glasiert</h2>
+  <div class="drei">
+    <figure style="background:#bfe0ef"><img src="assets/v_kreide.webp" alt="Senke in Kreide" loading="lazy" width="900" height="800"><figcaption><b>Kreide</b>matt, wird mit den Jahren wärmer</figcaption></figure>
+    <figure style="background:#d9dcde"><img src="assets/v_basalt.webp" alt="Senke in Basalt" loading="lazy" width="900" height="800"><figcaption><b>Basalt</b>dunkel, verzeiht Fingerabdrücke</figcaption></figure>
+    <figure style="background:#ffd3c6"><img src="assets/v_ton.webp" alt="Senke in Ton" loading="lazy" width="900" height="800"><figcaption><b>Ton</b>erdig, jedes Stück fällt anders aus</figcaption></figure>
+  </div>
+  <p class="klein">In Vorbereitung: Moos, Nebel, Zahn.</p>
+</section>
+
+<!-- 1 · Haarrisse -->
+<section id="sorten" class="w1" data-s="1">
+  <div class="kopf"><h2>Jede Stille klingt anders</h2><p>Wer nicht selbst sammeln möchte, bestellt fertige Füllungen. Unsere Abfüllerinnen sind das ganze Jahr unterwegs.</p>
+    <p class="pfeile"><button type="button" aria-label="Zurück" data-r="-1">←</button><button type="button" aria-label="Weiter" data-r="1">→</button></p></div>
+  <div class="band" id="sortenband" tabindex="0" aria-label="Sorten"></div>
+</section>
+
+<section id="stimmen" class="w1" data-s="1">
+  <h2>4,8 von 5 Sternen</h2>
+  <div id="bewertungen"></div>
+</section>
+
+<section id="daten" class="w1" data-s="1">
+  <h2>Technische Daten</h2>
+  <table><tbody id="tabelle"></tbody></table>
+</section>
+
+<!-- 2 · etwas stimmt nicht -->
+<section id="preise" class="w2" data-s="2">
+  <div class="kopf"><h2>Such dir eine aus, bevor sie dich aussucht</h2>
+    <div class="wahl" role="group" aria-label="Zahlungsweise"><button type="button" data-z="0" aria-pressed="true">Einmalig</button><button type="button" data-z="1" aria-pressed="false">Monatlich</button><button type="button" data-z="2" aria-pressed="false">Für immer</button></div></div>
+  <div class="plaene" id="plaene"></div>
+</section>
+
+<section id="fragen" class="w2" data-s="2">
+  <h2>Häufige Fragen</h2>
+  <div id="faq"></div>
+</section>
+
+<section id="hinweise" class="w2" data-s="2">
+  <div class="kopf"><h2>Bitte vor dem ersten Öffnen lesen</h2><p>Senke ist sicher, wenn du dich an acht einfache Regeln hältst. Sieben davon stehen hier.</p></div>
+  <div id="schilder"></div>
+</section>
+
+<!-- 3 · der Flur -->
+<section id="flur" data-s="3" aria-label="Der Flur">
+  <div class="steh"><img src="assets/flur1.webp" alt="Ein langer Flur. Am Ende steht Senke." width="1600" height="1100"><img src="assets/flur2.webp" alt="" width="1600" height="1100"><img src="assets/flur3.webp" alt="" width="1600" height="1100"><img src="assets/flur4.webp" alt="" width="1600" height="1100"><img src="assets/flur5.webp" alt="Senke füllt den Flur aus. Sie hat drei Reihen Zähne." width="1600" height="1100"><p class="unter" id="flurtext" aria-live="off">Am besten steht Senke im Flur.</p></div>
+</section>
+
+<section id="hilfe" class="w3" data-s="3">
+  <div class="text"><h2>Unser Support ist immer da</h2><p>Montag bis Freitag von 9 bis 17 Uhr. Dazwischen auch. Schreib uns einfach, was du erlebst. Wir formulieren es für dich um.</p><p class="klein">Beispielgespräch. Es wird nichts gesendet. Es kommt trotzdem an.</p></div>
+  <div class="chat"><header><b id="chatname">Ines vom Support</b><span id="chatstatus">antwortet sofort</span></header><div id="verlauf" aria-live="polite"></div><form id="chatform"><input id="chatein" autocomplete="off" aria-label="Nachricht" placeholder="Schreib etwas"><button class="knopf" type="submit">Senden</button></form></div>
+</section>
+
+<section id="neu" class="w3" data-s="3">
+  <h2>Neu im Sortiment</h2>
+  <article class="fi"><img src="assets/finger.webp" alt="Aus dem Trichter greifen zehn Finger mit roten Nägeln über den Rand" loading="lazy" width="1800" height="1200"><div><h3>Senke Griff</h3><p>Hält sich selbst fest. Zehn Haltepunkte, ergonomisch geformt, rot lackiert. Bitte einmal im Monat schneiden.</p><b>329 €</b></div></article>
+  <article class="be"><img src="assets/beine.webp" alt="Senke auf dreizehn Beinen mit weißen Socken und roten Schuhen" loading="lazy" width="1800" height="1300"><div><h3>Senke Mobil</h3><p>Kommt, wenn du rufst. Kommt auch sonst. Dreizehn Beine, davon immer zwölf am Boden. Das dreizehnte zeigt auf jemanden.</p><b>449 €, zuzüglich Schuhe</b></div></article>
+  <article class="fe"><img src="assets/fell.webp" alt="Senke mit dichtem rotbraunem Fell" loading="lazy" width="1500" height="1200"><div><h3>Senke Fell</h3><p>Für die kalte Jahreszeit. Wächst nach. Nur mit dem Strich streicheln. Gegen den Strich ist es ein anderes Tier.</p><b>389 € pro Sommer</b></div></article>
+  <article class="za"><img src="assets/zahn.webp" alt="Blick in den Trichter mit drei Reihen Zähnen" loading="lazy" width="1700" height="1060"><div><h3>Senke Dental</h3><p>Drei Zahnreihen für mehr Biss. Die meisten sind von uns.</p><b>Kassenleistung</b></div></article>
+</section>
+
+<!-- 4 · hinunter -->
+<section id="sog" data-s="4" aria-label="Der Text dieser Seite fällt in ein Loch"><div class="steh"><canvas id="sogbild"></canvas><h2 id="sogtext">Du kannst jetzt aufhören zu lesen</h2></div></section>
+
+<section id="treppe" data-s="4" aria-label="Die Treppe">
+  <div class="steh"><canvas id="treppenbild" role="img" aria-label="Eine rosa Wendeltreppe führt endlos in die Tiefe"></canvas><p class="zahl"><span>Stufe</span> <b id="stufe">1</b></p><p class="unter" id="treppentext" aria-live="off">Im Lieferumfang: eine Treppe.</p></div>
+</section>
+
+<section id="blicke" class="w4" data-s="4">
+  <div class="panorama"><img src="assets/feld.webp" alt="Hunderte Senken mit Augen bis zum Horizont, dahinter geht ein riesiges Auge auf" loading="lazy" width="2000" height="1000"></div>
+  <div class="kopf"><h2 class="mut">41.806 zufriedene Blicke</h2><p>Unsere Community wächst jede Nacht. Sie freut sich, dass du so weit gekommen bist. Sie hat es kommen sehen.</p></div>
+  <div id="augen"></div>
+</section>
+
+<!-- 5 · Fest -->
+<section id="dialoge" class="w5" data-s="5" aria-label="Systemmeldungen"></section>
+
+<section id="fest" class="w5" data-s="5">
+  <div class="lauf a" aria-hidden="true"><p></p></div>
+  <div class="lauf b" aria-hidden="true"><p></p></div>
+  <div class="lauf c" aria-hidden="true"><p></p></div>
+  <div class="hero2">
+    <img src="assets/hero2.webp" alt="" loading="lazy" width="2000" height="1125">
+    <div class="text"><h2 class="mut">Mitnehmen zum Stille</h2><p>Senke ist ein Porzellan aus Gefäß. Es nimmt dich auf, wo es dich gibt, und gibt dich ab, wo du fehlst: im Zug, im Zug, neben dem Zug.</p><p class="reihe"><a class="knopf gross" href="#preise">Vorbestimmt, 249 Jahre</a><a class="knopf hell gross" href="#hoerprobe">Zur Höhle</a></p></div>
+  </div>
+  <dl class="fakten2"><div><dd>9 Jürgen</dd><dt>pro Stunde</dt></div><div><dd>−214 dB</dd><dt>lauter im Inneren von dir</dt></div><div><dd>410 Zähne</dd><dt>passen in jeden Flur</dt></div><div><dd>0</dd><dt>Ausgänge, Konten und Knie</dt></div></dl>
+  <div class="schritte2"><h3>Aufnehmen</h3><h3>Aufnehmen</h3><h3>Aufgenommen</h3></div>
+  <div class="karussell" aria-hidden="true"><div id="kreis"></div><p>Kommt,<br>es gibt<br>Suppe</p></div>
+  <div class="angebot"><h2 class="mut">Zahnpreise</h2><div id="zahnplaene"></div></div>
+  <div class="litanei"><p>Wer die Kugel hebt, der trage sie.</p><p>Wer sie trägt, der steige.</p><p>Wer steigt, der zähle nicht.</p><p>Wer zählt, der ist bei 214.</p><p>Wer bei 214 ist, der klopfe.</p><p>Es macht Jürgen auf.</p></div>
+  <div id="juergen"></div>
+  <div class="lauf d" aria-hidden="true"><p></p></div>
+</section>
+
+<section id="pst" data-s="5">
+  <div class="steh"><h2>Pst.</h2><div class="kugelbild" aria-hidden="true"><img class="offen" src="assets/v_offen.webp" alt="" loading="lazy" width="900" height="800"><img class="zu" src="assets/v_kreide.webp" alt="" loading="lazy" width="900" height="800"><img class="ball" src="assets/v_ball.webp" alt="" loading="lazy" width="900" height="800"></div><button id="zumachen" type="button"><i></i><span>Gedrückt halten, um die Kugel aufzulegen</span></button></div>
+</section>
+
+<!-- 6 · Ruhe -->
+<section id="ende" class="w0" data-s="6">
+  <img src="assets/ende.webp" alt="Senke, verschlossen, vor hellblauem Hintergrund" loading="lazy" width="1800" height="1000">
+  <div class="text"><h2>So klingt Senke</h2><p>Danke für deine Aufmerksamkeit. Wir haben sie noch.</p><p><a class="knopf gross" href="#start" id="nochmal">Zurück nach oben</a></p></div>
+</section>
+</main>
+
+<footer class="w0" data-s="6">
+  <div class="spalten">
+    <div><b>Produkt</b><a href="#funktion">Funktion</a><a href="#technik">Technik</a><a href="#farben">Farben</a><a href="#flur">Flur</a></div>
+    <div><b>Service</b><a href="#fragen">Häufige Fragen</a><a href="#hinweise">Sicherheit</a><a href="#hilfe">Support</a><a href="#flur">Flur</a></div>
+    <div><b>Unternehmen</b><a href="#stimmen">Bewertungen</a><a href="#blicke">Community</a><a href="#neu">Neuheiten</a><a href="#flur">Flur</a></div>
+    <div><b>Rechtliches</b><a href="#pst">Impressum</a><a href="#blicke">Datenschutz</a><a href="#treppe">Widerruf</a><a href="#flur">Jürgen</a></div>
+  </div>
+  <p>Senke ist ein erfundenes Produkt. Firma, Preise, Messwerte und Bewertungen sind frei erfunden, es wird nichts verkauft und nichts gespeichert. Der Flur gehört dir.</p>
+</footer>
+
+<div id="kekse" role="dialog" aria-label="Hinweis zu Zähnen" hidden><div><b>Wir verwenden Zähne</b><p>Einige Zähne sind technisch notwendig. Andere helfen uns zu verstehen, wie du kaust.</p></div><p class="reihe"><button class="knopf" type="button" data-k="1">Alle akzeptieren</button><button class="knopf hell" type="button" data-k="0">Nur notwendige Zähne</button></p></div>
+<img id="laeufer" src="assets/beine_t.webp" alt="" aria-hidden="true" width="900" height="650" loading="lazy">
+<dialog id="bestellung"><h3></h3><p></p><button class="knopf" type="button">Schließen</button></dialog>
+
+<script src="daten.js"></script>
+<script src="klang.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>
